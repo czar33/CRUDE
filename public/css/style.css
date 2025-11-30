@@ -1,0 +1,119 @@
+/* ================================
+   TEMA DARK + LAYOUT SIDEBAR
+   ================================ */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #121212;
+    color: #e0e0e0;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    height: 100vh;
+}
+
+/* SIDEBAR */
+#lista {
+    width: 340px;
+    background: #1b1b1b;
+    padding: 20px;
+    overflow-y: auto;
+    border-right: 2px solid #222;
+}
+
+/* Scroll */
+#lista::-webkit-scrollbar {
+    width: 8px;
+}
+#lista::-webkit-scrollbar-thumb {
+    background: #444;
+    border-radius: 4px;
+}
+#lista::-webkit-scrollbar-thumb:hover {
+    background: #666;
+}
+
+/* FORM */
+#form {
+    flex: 1;
+    padding: 30px;
+    background: #181818;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#form input,
+#form textarea {
+    width: 100%;
+    padding: 12px;
+    background: #2a2a2a;
+    border: 1px solid #444;
+    border-radius: 5px;
+    font-size: 1rem;
+    color: #eee;
+}
+
+#form button {
+    background: #4caf50;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.nota {
+    background-color: #1e1e1e;
+    color: #fff;
+    padding: 16px;
+    border-radius: 8px;
+    width: 300px;
+    border-left: 5px solid #31d87b; 
+    margin: 10px 0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+    font-family: Arial, sans-serif;
+}
+
+.nota h3 {
+    margin: 0 0 8px 0;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nota p {
+    margin: 0 0 12px 0;
+    font-size: 15px;
+    color: #ddd;
+}
+
+.nota .acoes {
+    display: flex;
+    gap: 10px;
+}
+
+
+.nota .btn-editar {
+    background-color: #007bff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
+
+
+.nota .btn-excluir {
+    background-color: #dc3545;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
+
+
+.nota button:hover {
+    opacity: 0.85;
+}
